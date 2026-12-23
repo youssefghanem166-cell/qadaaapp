@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "قضاء - متابعة الصلوات الفائتة",
+  "name": "قضاء | رفيقك إلى الله",
   "short_name": "قضاء",
-  "description": "تابع قضاء الصلوات خطوة بخطوة",
+  "description": "رفيقك الشخصي للصلاة والقرآن والأذكار والأوراد",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f7f4",
-  "theme_color": "#173d35",
+  "background_color": "#0b1714",
+  "theme_color": "#102b25",
   "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
